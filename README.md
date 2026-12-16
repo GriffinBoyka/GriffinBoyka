@@ -1,7 +1,7 @@
 Hi, I’m Griffin Nibha Vasu Boyka 👋
 
-Founder & CEO at DigiMarketic | Technologist, Data Scientist & Growth Strategist (18+ Years)
-I operate at the intersection of Artificial Intelligence, Data Science, Cybersecurity, and Global Customer Acquisition—partnering with enterprise brands, public figures, and international leaders across New York, New Delhi, Europe, London, and Singapore.
+Founder & CEO at DigiMarketic | Technologist, Data Scientist & Digital Growth Strategist (18+ Years)
+I operate at the intersection of Artificial Intelligence, Data Science, Cybersecurity, and Global Customer Acquisition—advising enterprise brands, public figures, and international leaders across New York, New Delhi, Europe, London, and Singapore.
 
 🚀 Technical & Background Highlights
 
@@ -10,11 +10,10 @@ I operate at the intersection of Artificial Intelligence, Data Science, Cybersec
 • Robotics, DevOps & Multidisciplinary Study: Completed 3 years of Robotics & DevOps training at NIIT, coursework at Chandigarh University, and 590+ certifications across Google, Harvard, MIT, Cambridge, and SEMrush spanning AI, data analytics, cybersecurity, and astrophysics.
 • Languages: English, Hindi, German, Russian, and Spanish.
 
-Connect & Full Biography
+🌐 Connect & Full Biography
 
 • 📖 Full Story: From Folding Sarees at Age 5 to Scaling €1.4M+ Global Campaigns
 • 🌐 Website: griffinboyka.com
 • 🏢 Agency: digimarketic.com
 • 💼 LinkedIn: linkedin.com
 • 🐦 X (Twitter): @GriffinBoyka
--->
